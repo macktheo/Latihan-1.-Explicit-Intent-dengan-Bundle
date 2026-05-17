@@ -14,26 +14,50 @@
         android:hint="Nama Mahasiswa"
         android:inputType="textPersonName" />
 
-    <EditText
-        android:id="@+id/etNim"
+    <Spinner
+        android:id="@+id/spProdi"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="NIM"
-        android:inputType="number" />
+        android:layout_marginTop="16dp" />
 
-    <EditText
-        android:id="@+id/etProdi"
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Program Studi"
-        android:inputType="text" />
+        android:text="Jenjang Pendidikan"
+        android:layout_marginTop="16dp" />
+
+    <RadioGroup
+        android:id="@+id/rgJenjang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbD3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="D3" />
+
+        <RadioButton
+            android:id="@+id/rbD4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="D4" />
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/cbBeasiswa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Penerima Beasiswa"
+        android:layout_marginTop="16dp" />
 
     <Button
         android:id="@+id/btnKirim"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Kirim Data"
-        android:onClick="kirimData"
+        android:onClick="kirimBundle"
         android:layout_marginTop="24dp"/>
 
 </LinearLayout>
